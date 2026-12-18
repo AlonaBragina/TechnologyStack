@@ -1,4 +1,3 @@
-
 def cut_cake(cake)
   rows = cake.split
   height = rows.length

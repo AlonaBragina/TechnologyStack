@@ -1,0 +1,32 @@
+ЗВІТ ПРО УСПІШНІСТЬ СТУДЕНТІВ
+
+Усі оцінки:
+1. Alona | Neural Networks | 95
+2. Alona | Machine Learning | 90
+3. Alona | Web Technologies | 96
+4. Anna | Neural Networks | 88
+5. Anna | Machine Learning | 90
+6. Anna | Web Technologies | 94
+7. Kira | Neural Networks | 78
+8. Kira | Machine Learning | 82
+9. Kira | Web Technologies | 95
+10. Ulia | Machine Learning | 86
+11. Ulia | Web Technologies | 97
+12. Alona | Ruby | 92
+
+Середні бали студентів:
+Alona: 93.25
+Anna: 90.67
+Kira: 85.00
+Ulia: 91.50
+
+Найвищий середній бал:
+Alona: 93.25
+Найнижчий середній бал:
+Kira: 85.00
+
+Середні бали за предметами:
+Neural Networks: 87.00
+Machine Learning: 87.00
+Web Technologies: 95.50
+Ruby: 92.00
